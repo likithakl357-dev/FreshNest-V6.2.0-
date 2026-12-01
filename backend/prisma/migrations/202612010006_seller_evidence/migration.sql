@@ -1,0 +1,1 @@
+CREATE TABLE "SellerEvidence" ("id" TEXT PRIMARY KEY,"userId" TEXT NOT NULL REFERENCES "SellerApplication"("userId"),"category" TEXT NOT NULL,"mediaType" TEXT NOT NULL,"encrypted" BYTEA NOT NULL,"nonce" BYTEA NOT NULL,"tag" BYTEA NOT NULL,"createdAt" TIMESTAMP(3) NOT NULL DEFAULT CURRENT_TIMESTAMP,UNIQUE ("userId","category"));

@@ -1,0 +1,10 @@
+node_modules/
+.expo/
+.expo-home/
+dist/
+native-bundles/
+android/
+ios/
+.env
+.env.*
+!.env.example

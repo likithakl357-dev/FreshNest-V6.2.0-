@@ -1,0 +1,2 @@
+CREATE TABLE "SellerApplication" ("userId" TEXT PRIMARY KEY REFERENCES "User"("id"), "status" TEXT NOT NULL DEFAULT 'DRAFT' CHECK ("status" IN ('DRAFT','SUBMITTED','NEEDS_INFO','APPROVED','REJECTED')), "details" JSONB NOT NULL, "reviewNote" TEXT, "submittedAt" TIMESTAMP(3), "updatedAt" TIMESTAMP(3) NOT NULL);
+CREATE INDEX "SellerApplication_status_updatedAt_idx" ON "SellerApplication"("status","updatedAt");

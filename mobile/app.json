@@ -1,0 +1,60 @@
+{
+  "expo": {
+    "name": "FreshNest",
+    "slug": "freshnest-mobile",
+    "version": "6.2.2",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "scheme": "freshnest",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.freshnest.store",
+      "buildNumber": "8"
+    },
+    "android": {
+      "package": "com.freshnest.store",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#f4faf0"
+      },
+      "versionCode": 9
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/icon.png"
+    },
+    "plugins": [
+      "expo-secure-store",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Allow FreshNest to use your location when you check delivery or share a rider update."
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash.png",
+          "imageWidth": 200,
+          "backgroundColor": "#f5f7f5",
+          "resizeMode": "contain"
+        }
+      ],
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "Allow FreshNest to hear grocery items you dictate.",
+          "speechRecognitionPermission": "Allow FreshNest to transcribe your grocery list."
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "3a89be47-2e20-4b75-8191-919d4fa3ac25"
+      }
+    },
+    "owner": "likith357s-team"
+  }
+}
